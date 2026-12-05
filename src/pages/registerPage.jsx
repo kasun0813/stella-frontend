@@ -5,6 +5,7 @@ import { LuEye, LuEyeOff } from "react-icons/lu";
 import { MdMailOutline } from "react-icons/md";
 import { MdLockOutline } from "react-icons/md"; 
 import { motion } from "motion/react";
+import Logo from "../components/logo";
 
 export default function RegisterPage() {
 
@@ -51,17 +52,7 @@ export default function RegisterPage() {
                     className="w-full max-w-[440px] flex flex-col justify-center items-center px-[var(--space-8)] py-[var(--space-6)] bg-[var(--color-surface)] border border-[var(--color-border)] rounded-[var(--radius-lg)] shadow-[var(--shadow-sm)]"
                 >
                     {/* Brand Header */}
-                    <div className="flex items-center mb-[var(--space-5)] select-none">
-                        <img src="/Logo.png" alt="Stella Logo" className="w-20 h-20 object-contain shrink-0 mix-blend-multiply"/>
-                        <div className="flex flex-col -ml-3">
-                            <span className="text-[38px] font-semibold tracking-tight leading-[0.95] text-[var(--color-primary)]">
-                                Stella
-                            </span>
-                            <span className="mt-1.5 text-[10px] font-medium tracking-[0.36em] uppercase leading-none text-[var(--color-text-muted)] pl-[2px]">
-                                FASHION STORE
-                            </span>
-                        </div>
-                    </div>
+                    <Logo size = "lg" className="mb-[var(--space-5)]" />
 
                     {/* Welcome Headings */}
                     <h1 className="text-center text-[var(--color-text)] text-[26px] font-[var(--weight-semibold)] tracking-tight leading-[var(--leading-tight)]">
