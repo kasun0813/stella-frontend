@@ -1,12 +1,22 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import LoginPage from './pages/loginPage'
+import RegisterPage from './pages/registerPage'
 
 function App() {
   return (
-    <h1>Kasun</h1>
+    <BrowserRouter>
+      <div className='w-full h-[100vh] bg-red-600 flex justify-center items-center'>
+
+        <Routes path="/">
+          <Route path ="/" element={<h1 className='text-white text-3xl'>Home Page</h1>} />
+          <Route path ="/register" element={<RegisterPage/>} />
+          <Route path ="/login" element={<LoginPage/>} />
+        </Routes>
+
+      </div>
+    </BrowserRouter>
+    
   )
 }
 
